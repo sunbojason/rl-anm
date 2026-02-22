@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rl_anm"
+version = "0.0.1"
+authors = [
+    { name = "User", email = "user@example.com" },
+]
+description = "A package to test different RL methods with gym-anm."
+readme = "README.md"
+requires-python = ">=3.8"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+dependencies = [
+    "gym-anm",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+]
+
+[project.urls]
+"Homepage" = "https://github.com/user/rl-anm"
+"Bug Tracker" = "https://github.com/user/rl-anm/issues"
