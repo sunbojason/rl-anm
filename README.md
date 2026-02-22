@@ -6,7 +6,7 @@ A package to test different RL methods with `gym-anm`.
 
 1.  Clone the repository:
     ```bash
-    git clone https://github.com/user/rl-anm.git
+    git clone https://github.com/sunbojason/rl-anm.git
     cd rl-anm
     ```
 
